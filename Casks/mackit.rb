@@ -1,6 +1,6 @@
 cask "mackit" do
-  version "0.1.1"
-  sha256 "56e7b3f5a593657af22b954c6ea9743d2e8957ecfc3b1bd06c0683df95e48eaa"
+  version "0.1.2"
+  sha256 "3a5e705a738820a5a6372a258714d34d5e32f26c8e275f700aed388863d0629f"
 
   url "https://github.com/hongmono/mackit/releases/download/v#{version}/MacKit-#{version}.zip"
   name "MacKit"
