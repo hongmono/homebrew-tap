@@ -41,6 +41,18 @@ const apps = [
     requirement: "Apple Silicon · macOS 14+",
     icon: `${basePath}/apps/gitscope.png`,
   },
+  {
+    slug: "mackit",
+    name: "MacKit",
+    eyebrow: "Input utility",
+    description: "키 매핑, 입력기 HUD, 트랙패드 탭 전환을 메뉴바 하나로.",
+    detail:
+      "어떤 키든 다른 키로 바꾸고, 한영이 바뀔 때 화면에 알려 줍니다. 손가락 하나를 댄 채 옆을 톡 치면 이전·다음 탭으로 넘어갑니다.",
+    command: "brew install hongmono/tap/mackit",
+    github: "https://github.com/hongmono/mackit",
+    requirement: "Apple Silicon · macOS 14+",
+    icon: `${basePath}/apps/mackit.png`,
+  },
 ] as const;
 
 export default function Home() {
@@ -108,7 +120,7 @@ export default function Home() {
             <p className="section-index">01</p>
             <h2 id="apps-title">Apps for macOS</h2>
           </div>
-          <p>세 개의 도구, 각자의 한 가지 일.</p>
+          <p>네 개의 도구, 각자의 한 가지 일.</p>
         </div>
 
         <div className="app-grid">
@@ -141,6 +153,13 @@ export default function Home() {
                     className="product-shot lathe-shot"
                     src={`${basePath}/apps/lathe-carousel.png`}
                     alt="Lathe의 부채꼴 앱 전환 화면"
+                  />
+                )}
+                {app.slug === "mackit" && (
+                  <img
+                    className="product-shot mackit-shot"
+                    src={`${basePath}/apps/mackit-window.png`}
+                    alt="MacKit의 키 매핑 설정 화면"
                   />
                 )}
                 {app.slug === "gitscope" && (

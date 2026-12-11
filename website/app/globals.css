@@ -368,6 +368,21 @@ h1 {
     #edf0f3;
 }
 
+.app-visual-mackit {
+  background:
+    radial-gradient(circle at 20% 15%, rgb(255 255 255 / 95%), transparent 50%),
+    #ebeefa;
+}
+
+.mackit-shot {
+  width: calc(100% - 48px);
+  min-width: 490px;
+  border: 1px solid rgb(41 47 56 / 13%);
+  border-radius: 13px;
+  box-shadow: 0 28px 54px rgb(34 42 51 / 18%);
+  transform: translate(44px, 18px) scale(1.06);
+}
+
 .product-shot {
   display: block;
   max-width: none;
